@@ -1,0 +1,98 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Rainbow animation keyframes */
+@keyframes rainbow {
+    0%   { color: rgb(255, 0, 0); }       /* Red */
+    14%  { color: rgb(255, 127, 0); }     /* Orange */
+    28%  { color: rgb(255, 255, 0); }     /* Yellow */
+    42%  { color: rgb(0, 255, 0); }       /* Green */
+    57%  { color: rgb(0, 0, 255); }       /* Blue */
+    71%  { color: rgb(75, 0, 130); }      /* Indigo */
+    85%  { color: rgb(148, 0, 211); }     /* Violet */
+    100% { color: rgb(255, 0, 0); }       /* Back to Red */
+}
+
+/* Headings */
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    animation: rainbow 12s linear infinite; /* slower and smooth */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    animation: rainbow 12s linear infinite; /* same timing as h1 for sync */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* Grid layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(135deg, #e9edff, #dde2ff);
+    border-radius: 14px;
+    padding: 25px;
+    text-decoration: none;
+    color: rgb(34, 34, 34);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #5a5ad6;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Hover effects */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    h1 {
+        font-size: 28px;
+    }
+}
+

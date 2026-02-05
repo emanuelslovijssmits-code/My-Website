@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <title>Par mani</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      font-size: 2.5rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 80%;
+      max-width: 900px;
+    }
+
+    .box {
+      background: rgba(255 255 255 / 0.1);
+      border-radius: 15px;
+      padding: 30px 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+      /* 🔥 JAUNĀ SLIDE ANIMĀCIJA */
+      opacity: 0;
+      transform: translateX(-100vw); /* no pilnīgas kreisās puses */
+      animation: slideInLeft 0.8s ease-out forwards;
+
+      /* Hover smooth */
+      transition:
+        box-shadow 0.35s ease,
+        filter 0.35s ease,
+        border 0.35s ease;
+
+      position: relative;
+      border: 2px solid rgba(255, 255, 255, 0.1); /* smalka sākuma līnija */
+    }
+
+    /* delay katrai kastei */
+    .box:nth-child(1) { animation-delay: 0.2s; }
+    .box:nth-child(2) { animation-delay: 0.4s; }
+    .box:nth-child(3) { animation-delay: 0.6s; }
+
+    /* 🌟 Neon outline hover */
+    .box:hover {
+      border: 2px solid #00ffff; /* neona outline */
+      box-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #00ffff,
+        0 0 80px #00ffff;
+      filter: brightness(1.1);
+      transform: translateX(0) translateY(-6px); /* mazs pacēlums hover */
+    }
+
+    @keyframes slideInLeft {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .box h2 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    .box p {
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: #ddd;
+      margin: 0;
+    }
+
+    a.back-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: white;
+      text-decoration: none;
+      background-color: #5a5ad6;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: background-color 0.25s ease;
+    }
+
+    a.back-link:hover {
+      background-color: #4547b1;
+    }
+
+    @media (max-width: 940px) {
+      .box {
+        width: 100%;
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Par mani</h1>
+
+  <div class="container">
+    <div class="box">
+      <h2>🙋 Par mani</h2>
+      <p>Sveiki! Esmu Lovijs, mani interesē programmēšana, spēļu izstrāde un māksla. Esmu radošs un vienmēr meklēju jaunas iespējas mācīties.</p>
+    </div>
+
+    <div class="box">
+      <h2>🌟 Mani sapņi</h2>
+      <p>Mans sapnis ir radīt savas spēles, kas iedvesmo citus. Vēlos ceļot, iepazīt pasauli un attīstīt savas prasmes tehnoloģiju jomā.</p>
+    </div>
+
+    <div class="box">
+      <h2>💻 Kurš taisīja saiti</h2>
+      <p>Šo mājaslapu izveidoju es pats, lai parādītu savas prasmes un idejas. Katrs elements šeit ir mans darbs, un esmu lepns par rezultātu.</p>
+    </div>
+  </div>
+
+  <a class="back-link" href="../index.html">Atpakaļ</a>
+
+</body>
+</html>
+
+
